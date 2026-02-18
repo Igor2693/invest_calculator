@@ -1,13 +1,13 @@
+import {formatter} from '../../util/investment'
 
-
-export default function TableBodyItem() {
+export default function TableBodyItem({result}) {
     return (
         <tr>
-            <td>1</td>
-            <td>20$</td>
-            <td>30$</td>
-            <td>40$</td>
-            <td>50$</td>
+            <td>{result.year}</td>
+            <td>{formatter.format(result.valueEndOfYear)}</td>
+            <td>{formatter.format(result.interest)}</td>
+            <td>{formatter.format(result.interest)}</td>
+            <td>{formatter.format(result.annualInvestment)}</td>
         </tr>
     )
 }
